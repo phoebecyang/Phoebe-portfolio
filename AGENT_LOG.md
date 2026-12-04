@@ -11,3 +11,4 @@ This log records Phoebe’s prompts to ChatGPT Codex (local) in chronological or
 7. “Attached my my resume, don't put everything on the website, just briefly introduce myself and my background, my undergrad degree and is currently pursuing a master degree at UofI , you can leave out the work experience, just include my projects at school”
 8. “Add my linkedin link to the about page, as well as my email:phoebecyang@gmail.com, phone number:[redacted]”
 9. [https://www.linkedin.com/in/phoebe-yang-76a727353/](https://www.linkedin.com/in/phoebe-yang-76a727353/)
+10. “Phoebe is my preferred name and Han-Chung Yang is my offical name, update this on the website”
