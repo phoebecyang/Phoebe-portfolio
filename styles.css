@@ -108,6 +108,7 @@ h1 {
   grid-template-columns: 1fr 1fr;
   border-block: 1px solid var(--line);
 }
+.project + .project { margin-top: 1.5rem; }
 .project-visual, .project-copy {
   padding: clamp(1.2rem, 4vw, 4rem);
 }
