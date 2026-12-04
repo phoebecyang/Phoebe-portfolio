@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strait of Hormuz and Brent Oil | Phoebe Yang</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header shell">
+    <a class="brand" href="index.html">Phoebe Yang</a>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="work.html" aria-current="true">Work</a>
+        <a href="about.html">About</a>
+    </nav>
+  </header>
+  <main class="shell" id="main">
+
+    <article class="interior case-study">
+      <p class="eyebrow"><a href="work.html">Selected work</a> / Time-series analysis</p>
+      <h1>Strait of Hormuz and Brent Oil</h1>
+      <p class="prose intro">For a team project, I prepared the time-series comparison of Brent oil price movements and observed ship transits through the Strait of Hormuz.</p>
+      <figure class="chart"><img src="assets/brent-monthly-moves.png" alt="Monthly average absolute daily Brent price changes, with larger moves after March 2, 2026." loading="lazy"><figcaption>The average absolute daily Brent move rose from 1.57% to 3.63% across the comparison windows.</figcaption></figure><figure class="chart"><img src="assets/hormuz-monthly-transits.png" alt="Monthly average observed vessel transits through the Strait of Hormuz." loading="lazy"><figcaption>The IMF records used in this analysis show 85.0 daily transits before the comparison date and 6.2 afterward.</figcaption></figure><div class="prose"><h2>How I checked the result</h2><p>I calculated absolute changes between consecutive observed Brent prices. I compared March 3, 2025–February 27, 2026 with March 2–October 20, 2026 and checked the result using an independent EIA download. Shipping averages use calendar days, including observed zeros. The analysis compares time periods and does not isolate a causal effect.</p></div><p class="credit">Source: U.S. Energy Information Administration, Europe Brent Spot Price FOB, and IMF PortWatch, Daily Chokepoints Data. Group coursework for BDI 513.</p>
+    </article>
+  </main>
+  <footer class="shell site-footer">
+    <span>Phoebe Yang</span>
+    <a href="https://github.com/phoebecyang">GitHub</a>
+  </footer>
+</body>
+</html>
