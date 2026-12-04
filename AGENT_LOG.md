@@ -9,3 +9,5 @@ This log records Phoebe’s prompts to ChatGPT Codex (local) in chronological or
 5. “I want you to create a markdown file recording every prompt I give here into the repository so I can keep track of the things I ask”
 6. “I want my design of the portfolio to look similar to this website, with a clean look but with a well designed title, I want to color of the title to be blue and the background can stay the same color as the example, the portfolio will be multiple page instead of just one pahe” [Reference: sbwebdesign on Awwwards.]
 7. “Attached my my resume, don't put everything on the website, just briefly introduce myself and my background, my undergrad degree and is currently pursuing a master degree at UofI , you can leave out the work experience, just include my projects at school”
+8. “Add my linkedin link to the about page, as well as my email:phoebecyang@gmail.com, phone number:[redacted]”
+9. [https://www.linkedin.com/in/phoebe-yang-76a727353/](https://www.linkedin.com/in/phoebe-yang-76a727353/)
