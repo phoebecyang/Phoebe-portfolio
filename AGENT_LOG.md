@@ -16,3 +16,5 @@ This log records Phoebe’s prompts to ChatGPT Codex (local) in chronological or
 12. [Shared the assignment instructions for presenting eight work items, including the requirement for self-contained project pages.] “Give me some ideas on how I can present what I have on the page”
 13. “Read through all of my projects on my computer, give me options on what I can also put onto the website that can be clearly illustrated while showcasing what I have learned”
 14. “let's use the eight projects above for the website, leave out AWG because we are instructed not to present the data publicly by the professor”
+15. “[https://claude.ai/artifact/2Lt7QmzvYrUBCEDaotzgKt#slide-e452ba59bb53](https://claude.ai/artifact/2Lt7QmzvYrUBCEDaotzgKt#slide-e452ba59bb53)
+    this is the slides for the NYC community food presentation, can you include this on the website, like showcasing the tableau and python analysis I did for the presentation”

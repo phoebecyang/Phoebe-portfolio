@@ -198,3 +198,17 @@ thead { background: #ebe7de; }
   .bar-chart strong { grid-column: 2; grid-row: 1; }
   th, td { padding-inline: 0.3rem; }
 }
+
+.nyc-analysis { margin-block: 2.5rem; }
+.seasonal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  gap: 1rem;
+}
+.seasonal-grid .table-wrap { margin-block: 0; }
+.seasonal-table { font-variant-numeric: tabular-nums; }
+.seasonal-table td {
+  background: color-mix(in srgb, var(--blue) var(--shade), #fbf8f0);
+  color: #111;
+}
+.seasonal-table th, .seasonal-table td { text-align: right; }

@@ -21,8 +21,88 @@
     <article class="interior case-study">
       <p class="eyebrow"><a href="work.html">Selected work</a> / Business intelligence</p>
       <h1>NYC Food-Assistance Program Use</h1>
-      <p class="prose intro">I explored how quarterly use of NYC Community Food Connection food pantries and soup kitchens changed over 2025.</p>
-      <figure class="chart"><figcaption>Food Pantries · individuals served</figcaption><ul class="bar-chart"><li><span>Q1</span><span class="bar-track" aria-hidden="true"><span style="--size: 95.202%"></span></span><strong>8,320,639</strong></li><li><span>Q2</span><span class="bar-track" aria-hidden="true"><span style="--size: 96.333%"></span></span><strong>8,419,490</strong></li><li><span>Q3</span><span class="bar-track" aria-hidden="true"><span style="--size: 86.328%"></span></span><strong>7,545,051</strong></li><li><span>Q4</span><span class="bar-track" aria-hidden="true"><span style="--size: 100.000%"></span></span><strong>8,739,992</strong></li></ul></figure><figure class="chart"><figcaption>Soup Kitchens · meals served</figcaption><ul class="bar-chart"><li><span>Q1</span><span class="bar-track" aria-hidden="true"><span style="--size: 94.361%"></span></span><strong>920,014</strong></li><li><span>Q2</span><span class="bar-track" aria-hidden="true"><span style="--size: 100.000%"></span></span><strong>974,994</strong></li><li><span>Q3</span><span class="bar-track" aria-hidden="true"><span style="--size: 92.480%"></span></span><strong>901,679</strong></li><li><span>Q4</span><span class="bar-track" aria-hidden="true"><span style="--size: 96.824%"></span></span><strong>944,031</strong></li></ul></figure><div class="prose"><h2>Why the measures are separate</h2><p>Food pantry service peaked in Q4, while soup kitchen meals peaked in Q2. The source reports individuals served for food pantries and meals served for soup kitchens. I grouped the records by reporting quarter and kept the measures separate. Service totals can include repeat visits, so adding quarters would not give a count of unique New Yorkers.</p></div><p class="credit">Source: <a href="https://data.cityofnewyork.us/Social-Services/Community-Food-Connection-Quarterly-Report-/mpqk-skis">NYC Open Data, Community Food Connection Quarterly Report</a>. Charts derived from the course project’s data extract.</p>
+      <p class="prose intro">For my BADM 557 team presentation, I used Python to prepare NYC’s quarterly service data and compare forecasts. I used Tableau to show long-term trends, year-over-year changes, and seasonal patterns.</p>
+      <p><a class="button" href="https://claude.ai/artifact/2Lt7QmzvYrUBCEDaotzgKt#slide-e452ba59bb53">View the Feeding NYC presentation</a></p>
+
+      <section class="nyc-analysis">
+        <div class="prose">
+          <h2>Tableau analysis</h2>
+          <p>Q1 had the lowest reported count in <strong>10 of 12 years</strong> for food pantries and <strong>9 of 12 years</strong> for soup kitchens. Across complete years from 2014 through 2025, Q1 accounted for an average of 22.8% of each year’s pantry count and 23.3% of each year’s soup kitchen count. An even split would be 25% per quarter.</p>
+          <p>These tables recreate the presentation’s seasonal heatmaps from my Tableau export. Darker cells indicate larger shares of the annual total.</p>
+        </div>
+        <div class="seasonal-grid">
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Food Pantries · share of annual count">
+          <table class="seasonal-table">
+            <caption>Food Pantries · share of annual count</caption>
+            <thead><tr><th scope="col">Year</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">2014</th><td style="--shade: 22.6%">22.1%</td><td style="--shade: 32.1%">25.0%</td><td style="--shade: 31.4%">24.8%</td><td style="--shade: 41.9%">28.1%</td></tr>
+              <tr><th scope="row">2015</th><td style="--shade: 25.5%">23.0%</td><td style="--shade: 32.2%">25.1%</td><td style="--shade: 31.5%">24.9%</td><td style="--shade: 38.8%">27.1%</td></tr>
+              <tr><th scope="row">2016</th><td style="--shade: 24.3%">22.6%</td><td style="--shade: 39.3%">27.3%</td><td style="--shade: 30.0%">24.4%</td><td style="--shade: 34.4%">25.8%</td></tr>
+              <tr><th scope="row">2017</th><td style="--shade: 26.5%">23.3%</td><td style="--shade: 33.3%">25.4%</td><td style="--shade: 29.8%">24.3%</td><td style="--shade: 38.4%">27.0%</td></tr>
+              <tr><th scope="row">2018</th><td style="--shade: 28.9%">24.0%</td><td style="--shade: 36.9%">26.5%</td><td style="--shade: 30.3%">24.5%</td><td style="--shade: 31.8%">24.9%</td></tr>
+              <tr><th scope="row">2019</th><td style="--shade: 27.6%">23.6%</td><td style="--shade: 34.8%">25.9%</td><td style="--shade: 31.6%">24.9%</td><td style="--shade: 34.0%">25.6%</td></tr>
+              <tr><th scope="row">2020</th><td style="--shade: 0.4%">15.1%</td><td style="--shade: 45.7%">29.3%</td><td style="--shade: 45.4%">29.2%</td><td style="--shade: 36.5%">26.4%</td></tr>
+              <tr><th scope="row">2021</th><td style="--shade: 25.0%">22.8%</td><td style="--shade: 39.5%">27.3%</td><td style="--shade: 31.6%">24.9%</td><td style="--shade: 32.0%">25.0%</td></tr>
+              <tr><th scope="row">2022</th><td style="--shade: 31.9%">25.0%</td><td style="--shade: 36.3%">26.4%</td><td style="--shade: 29.3%">24.1%</td><td style="--shade: 30.5%">24.5%</td></tr>
+              <tr><th scope="row">2023</th><td style="--shade: 27.1%">23.5%</td><td style="--shade: 34.3%">25.7%</td><td style="--shade: 30.4%">24.5%</td><td style="--shade: 36.2%">26.3%</td></tr>
+              <tr><th scope="row">2024</th><td style="--shade: 28.5%">23.9%</td><td style="--shade: 33.4%">25.4%</td><td style="--shade: 31.2%">24.7%</td><td style="--shade: 34.9%">25.9%</td></tr>
+              <tr><th scope="row">2025</th><td style="--shade: 32.6%">25.2%</td><td style="--shade: 33.6%">25.5%</td><td style="--shade: 25.1%">22.8%</td><td style="--shade: 36.7%">26.5%</td></tr>
+            </tbody>
+          </table>
+        </div>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Soup Kitchens · share of annual count">
+          <table class="seasonal-table">
+            <caption>Soup Kitchens · share of annual count</caption>
+            <thead><tr><th scope="col">Year</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">Q4</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">2014</th><td style="--shade: 23.6%">22.4%</td><td style="--shade: 33.4%">25.4%</td><td style="--shade: 36.9%">26.5%</td><td style="--shade: 34.1%">25.7%</td></tr>
+              <tr><th scope="row">2015</th><td style="--shade: 27.3%">23.5%</td><td style="--shade: 33.5%">25.5%</td><td style="--shade: 36.7%">26.5%</td><td style="--shade: 30.6%">24.6%</td></tr>
+              <tr><th scope="row">2016</th><td style="--shade: 27.2%">23.5%</td><td style="--shade: 32.0%">25.0%</td><td style="--shade: 35.9%">26.2%</td><td style="--shade: 32.8%">25.3%</td></tr>
+              <tr><th scope="row">2017</th><td style="--shade: 26.6%">23.3%</td><td style="--shade: 31.9%">25.0%</td><td style="--shade: 36.8%">26.5%</td><td style="--shade: 32.7%">25.2%</td></tr>
+              <tr><th scope="row">2018</th><td style="--shade: 26.2%">23.2%</td><td style="--shade: 32.8%">25.2%</td><td style="--shade: 35.0%">25.9%</td><td style="--shade: 34.0%">25.6%</td></tr>
+              <tr><th scope="row">2019</th><td style="--shade: 28.2%">23.8%</td><td style="--shade: 33.5%">25.5%</td><td style="--shade: 34.4%">25.7%</td><td style="--shade: 31.9%">25.0%</td></tr>
+              <tr><th scope="row">2020</th><td style="--shade: 18.4%">20.8%</td><td style="--shade: 46.0%">29.6%</td><td style="--shade: 42.4%">28.2%</td><td style="--shade: 20.5%">21.4%</td></tr>
+              <tr><th scope="row">2021</th><td style="--shade: 20.2%">21.3%</td><td style="--shade: 38.7%">27.1%</td><td style="--shade: 32.9%">25.3%</td><td style="--shade: 36.2%">26.3%</td></tr>
+              <tr><th scope="row">2022</th><td style="--shade: 32.3%">25.1%</td><td style="--shade: 32.4%">25.1%</td><td style="--shade: 29.4%">24.2%</td><td style="--shade: 33.9%">25.6%</td></tr>
+              <tr><th scope="row">2023</th><td style="--shade: 24.9%">22.8%</td><td style="--shade: 31.9%">25.0%</td><td style="--shade: 31.9%">25.0%</td><td style="--shade: 39.3%">27.3%</td></tr>
+              <tr><th scope="row">2024</th><td style="--shade: 32.8%">25.2%</td><td style="--shade: 33.0%">25.3%</td><td style="--shade: 29.5%">24.2%</td><td style="--shade: 32.7%">25.2%</td></tr>
+              <tr><th scope="row">2025</th><td style="--shade: 30.7%">24.6%</td><td style="--shade: 35.4%">26.1%</td><td style="--shade: 29.1%">24.1%</td><td style="--shade: 32.8%">25.2%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        </div>
+      </section>
+
+      <section class="nyc-analysis">
+        <div class="prose">
+          <h2>Python analysis</h2>
+          <p>I converted comma-formatted counts to numbers, standardized dates, and assigned each observation to its reporting quarter. I calculated year-over-year changes by matching the same quarter in the previous year and used complete years for the seasonality comparison.</p>
+          <p>I evaluated a regression model against a seasonal baseline that uses the same quarter from the prior year. The baseline had lower mean absolute percentage error (MAPE) for both programs across the eight evaluation quarters from Q3 2024 through Q2 2026.</p>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Average forecast error across eight quarters (MAPE)">
+          <table class="">
+            <caption>Average forecast error across eight quarters (MAPE)</caption>
+            <thead><tr><th scope="col">Program</th><th scope="col">Seasonal baseline</th><th scope="col">Regression</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Food Pantries</th><td>5.06%</td><td>7.46%</td></tr>
+              <tr><th scope="row">Soup Kitchens</th><td>5.22%</td><td>6.07%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Q2 2026 forecast example">
+          <table class="">
+            <caption>Q2 2026 forecast example</caption>
+            <thead><tr><th scope="col">Program</th><th scope="col">Actual</th><th scope="col">Seasonal baseline</th><th scope="col">Regression</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Food Pantries</th><td>8,291,839</td><td>8,419,490</td><td>9,515,529</td></tr>
+              <tr><th scope="row">Soup Kitchens</th><td>858,335</td><td>974,994</td><td>965,879</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="prose">The city reports people served by food pantries and meals served by soup kitchens. The counts can include repeat visits. I evaluated each program separately because the units differ.</p>
+      </section>
+      <p class="credit">Data source · <a href="https://data.cityofnewyork.us/Social-Services/Community-Food-Connection-Quarterly-Report-/mpqk-skis">NYC Open Data, Community Food Connection Quarterly Report</a>. Tables use project exports prepared for Tableau. Group coursework for BADM 557.</p>
     </article>
   </main>
   <footer class="shell site-footer">
