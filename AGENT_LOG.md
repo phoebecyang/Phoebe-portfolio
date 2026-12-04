@@ -23,3 +23,4 @@ This log records Phoebe’s prompts to ChatGPT Codex (local) in chronological or
 17. “for the NYC food community presentation, I don't want the link to the presentation, I want it to be like a dashboard within the website which viewers can click to view the presentation in a easier way and make it more presentable”
 18. “replace the starbucks and smartphone breakdown with these two case studies, because they dive deeper into analysis” [Files: case-study-04-rideshare-trips.ipynb and case-study-03-airbnb-listings-sql.ipynb.]
 19. “for the strait of hormuz, also do the same thing for it, like the NYC food community”
+20. “The Phoebe Yang is too big for the first page, include my school and degree on the first page”
