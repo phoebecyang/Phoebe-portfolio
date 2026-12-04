@@ -213,14 +213,14 @@ thead { background: #ebe7de; }
 }
 .seasonal-table th, .seasonal-table td { text-align: right; }
 
-.nyc-dashboard {
+.project-dashboard {
   margin-block: 2rem;
   border: 1px solid var(--line);
   border-radius: 0.75rem;
   background: #fbf8f0;
 }
-.nyc-dashboard [hidden] { display: none; }
-.nyc-controls {
+.project-dashboard [hidden] { display: none; }
+.dashboard-controls {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.4rem;
@@ -229,7 +229,7 @@ thead { background: #ebe7de; }
   background: #efebe0;
   border-radius: 0.75rem 0.75rem 0 0;
 }
-.nyc-controls button, .nyc-year select {
+.dashboard-controls button, .nyc-year select {
   font: inherit;
   color: var(--ink);
   border: 1px solid transparent;
@@ -238,12 +238,12 @@ thead { background: #ebe7de; }
   min-height: 2.75rem;
   cursor: pointer;
 }
-.nyc-controls button { background: transparent; }
-.nyc-controls button:hover { border-color: var(--blue); }
-.nyc-controls button[aria-pressed="true"] { background: var(--blue); color: white; }
-.nyc-dashboard :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
-.nyc-dashboard .nyc-analysis { margin: 0; padding: clamp(0.8rem, 3.5vw, 2.4rem); }
-.nyc-dashboard .prose:first-child { margin-top: 0; }
+.dashboard-controls button { background: transparent; }
+.dashboard-controls button:hover { border-color: var(--blue); }
+.dashboard-controls button[aria-pressed="true"] { background: var(--blue); color: white; }
+.project-dashboard :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.project-dashboard .dashboard-view { margin: 0; padding: clamp(0.8rem, 3.5vw, 2.4rem); }
+.project-dashboard .prose:first-child { margin-top: 0; }
 .nyc-trends-heading { display: flex; justify-content: space-between; gap: 0.8rem; flex-wrap: wrap; }
 .nyc-trends-heading h2 { margin-bottom: 0.45rem; }
 .nyc-year { display: grid; align-content: start; gap: 0.3rem; font-weight: 650; }
@@ -253,9 +253,9 @@ thead { background: #ebe7de; }
 .nyc-chart-grid .bar-chart li { grid-template-columns: 2.2rem minmax(1rem, 1fr) 5.25rem; }
 .nyc-unit { display: block; font-size: 0.9rem; font-weight: 500; }
 .nyc-year-summary { margin: 1rem 0 0.3rem; font-weight: 650; }
-.nyc-dashboard .credit { margin-bottom: 0; }
+.project-dashboard .credit { margin-bottom: 0; }
 
 @media (max-width: 32rem) {
-  .nyc-controls { grid-template-columns: 1fr; }
+  .dashboard-controls { grid-template-columns: 1fr; }
   .nyc-chart-grid .bar-chart li { grid-template-columns: 1fr auto; }
 }

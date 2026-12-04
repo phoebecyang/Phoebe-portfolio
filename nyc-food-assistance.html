@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NYC Food-Assistance Program Use | Phoebe Yang</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="dashboard-views.js" defer></script>
   <script src="nyc-dashboard.js" defer></script>
 </head>
 <body>
@@ -23,13 +24,13 @@
       <p class="eyebrow"><a href="work.html">Selected work</a> / Business intelligence</p>
       <h1>NYC Food-Assistance Program Use</h1>
       <p class="prose intro">For my BADM 557 team presentation, I used Python to prepare NYC’s quarterly service data and compare forecasts. I used Tableau to show long-term trends, year-over-year changes, and seasonal patterns.</p>
-      <div class="nyc-dashboard">
-        <div class="nyc-controls" role="group" aria-label="Dashboard views" hidden>
+      <div class="project-dashboard">
+        <div class="dashboard-controls" role="group" aria-label="Dashboard views" hidden>
           <button type="button" aria-controls="service-trends" aria-pressed="true">Service trends</button>
           <button type="button" aria-controls="seasonal-patterns" aria-pressed="false">Tableau seasonality</button>
           <button type="button" aria-controls="forecast-models" aria-pressed="false">Python forecasts</button>
         </div>
-        <section class="nyc-analysis" id="service-trends" aria-labelledby="trends-heading">
+        <section class="dashboard-view nyc-analysis" id="service-trends" aria-labelledby="trends-heading">
           <div class="nyc-trends-heading">
             <div>
               <h2 id="trends-heading">Quarterly service use</h2>
@@ -77,7 +78,7 @@
           <script type="application/json" id="nyc-quarter-data">{"2014":{"Food Pantries":{"1":2304566,"2":2614548,"3":2590762,"4":2936109},"Soup Kitchens":{"1":546411,"2":621126,"3":648399,"4":626718}},"2015":{"Food Pantries":{"1":2505041,"2":2732983,"3":2709911,"4":2956771},"Soup Kitchens":{"1":561863,"2":608178,"3":632085,"4":586631}},"2016":{"Food Pantries":{"1":2652314,"2":3201449,"3":2863145,"4":3024016},"Soup Kitchens":{"1":553408,"2":589221,"3":617869,"4":595141}},"2017":{"Food Pantries":{"1":2854430,"2":3111791,"3":2980128,"4":3309266},"Soup Kitchens":{"1":558290,"2":597940,"3":634097,"4":603371}},"2018":{"Food Pantries":{"1":3047380,"2":3365723,"3":3102692,"4":3162624},"Soup Kitchens":{"1":580197,"2":631541,"3":649180,"4":641533}},"2019":{"Food Pantries":{"1":3059360,"2":3349553,"3":3222529,"4":3320905},"Soup Kitchens":{"1":637073,"2":681537,"3":688730,"4":667465}},"2020":{"Food Pantries":{"1":3392824,"2":6569071,"3":6543396,"4":5919957},"Soup Kitchens":{"1":658861,"2":938786,"3":896333,"4":679626}},"2021":{"Food Pantries":{"1":6825991,"2":8185643,"3":7442856,"4":7484939},"Soup Kitchens":{"1":633900,"2":806035,"3":752509,"4":782738}},"2022":{"Food Pantries":{"1":7447280,"2":7861213,"3":7203053,"4":7315960},"Soup Kitchens":{"1":779679,"2":780483,"3":751797,"4":795751}},"2023":{"Food Pantries":{"1":7073843,"2":7745824,"3":7385665,"4":7929401},"Soup Kitchens":{"1":786025,"2":860697,"3":861043,"4":940431}},"2024":{"Food Pantries":{"1":7894279,"2":8400008,"3":8169358,"4":8558629},"Soup Kitchens":{"1":921796,"2":924933,"3":884091,"4":921657}},"2025":{"Food Pantries":{"1":8320639,"2":8419490,"3":7545051,"4":8739992},"Soup Kitchens":{"1":920014,"2":974994,"3":901679,"4":944031}}}</script>
         </section>
 
-      <section class="nyc-analysis" id="seasonal-patterns" aria-labelledby="seasonality-heading">
+      <section class="dashboard-view nyc-analysis" id="seasonal-patterns" aria-labelledby="seasonality-heading">
         <div class="prose">
           <h2 id="seasonality-heading">Seasonal patterns</h2>
           <p>Q1 had the lowest reported count in <strong>10 of 12 years</strong> for food pantries and <strong>9 of 12 years</strong> for soup kitchens. Across complete years from 2014 through 2025, Q1 accounted for an average of 22.8% of each year’s pantry count and 23.3% of each year’s soup kitchen count. An even split would be 25% per quarter.</p>
@@ -127,7 +128,7 @@
         </div>
       </section>
 
-      <section class="nyc-analysis" id="forecast-models" aria-labelledby="forecast-heading">
+      <section class="dashboard-view nyc-analysis" id="forecast-models" aria-labelledby="forecast-heading">
         <div class="prose">
           <h2 id="forecast-heading">Which forecast performed better?</h2>
           <p>I converted comma-formatted counts to numbers, standardized dates, and assigned each observation to its reporting quarter. I calculated year-over-year changes by matching the same quarter in the previous year and used complete years for the seasonality comparison.</p>
