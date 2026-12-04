@@ -14,3 +14,4 @@ This log records Phoebe’s prompts to ChatGPT Codex (local) in chronological or
 10. “Phoebe is my preferred name and Han-Chung Yang is my offical name, update this on the website”
 11. “can you read through all of my repository in github?”
 12. [Shared the assignment instructions for presenting eight work items, including the requirement for self-contained project pages.] “Give me some ideas on how I can present what I have on the page”
+13. “Read through all of my projects on my computer, give me options on what I can also put onto the website that can be clearly illustrated while showcasing what I have learned”
