@@ -18,3 +18,5 @@ This log records Phoebe’s prompts to ChatGPT Codex (local) in chronological or
 14. “let's use the eight projects above for the website, leave out AWG because we are instructed not to present the data publicly by the professor”
 15. “[https://claude.ai/artifact/2Lt7QmzvYrUBCEDaotzgKt#slide-e452ba59bb53](https://claude.ai/artifact/2Lt7QmzvYrUBCEDaotzgKt#slide-e452ba59bb53)
     this is the slides for the NYC community food presentation, can you include this on the website, like showcasing the tableau and python analysis I did for the presentation”
+16. “this is the slides for the Hormuz oil presentation, also include this in the slides to represent our findings in this project
+    [https://claude.ai/artifact/KsZQ89mP7JuBKbr7GAN1fY#slide-3dd33bdac6c2](https://claude.ai/artifact/KsZQ89mP7JuBKbr7GAN1fY#slide-3dd33bdac6c2)”

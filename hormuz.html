@@ -22,7 +22,29 @@
       <p class="eyebrow"><a href="work.html">Selected work</a> / Time-series analysis</p>
       <h1>Strait of Hormuz and Brent Oil</h1>
       <p class="prose intro">For a team project, I prepared the time-series comparison of Brent oil price movements and observed ship transits through the Strait of Hormuz.</p>
-      <figure class="chart"><img src="assets/brent-monthly-moves.png" alt="Monthly average absolute daily Brent price changes, with larger moves after March 2, 2026." loading="lazy"><figcaption>The average absolute daily Brent move rose from 1.57% to 3.63% across the comparison windows.</figcaption></figure><figure class="chart"><img src="assets/hormuz-monthly-transits.png" alt="Monthly average observed vessel transits through the Strait of Hormuz." loading="lazy"><figcaption>The IMF records used in this analysis show 85.0 daily transits before the comparison date and 6.2 afterward.</figcaption></figure><div class="prose"><h2>How I checked the result</h2><p>I calculated absolute changes between consecutive observed Brent prices. I compared March 3, 2025–February 27, 2026 with March 2–October 20, 2026 and checked the result using an independent EIA download. Shipping averages use calendar days, including observed zeros. The analysis compares time periods and does not isolate a causal effect.</p></div><p class="credit">Source: U.S. Energy Information Administration, Europe Brent Spot Price FOB, and IMF PortWatch, Daily Chokepoints Data. Group coursework for BDI 513.</p>
+      <p><a class="button" href="https://claude.ai/artifact/KsZQ89mP7JuBKbr7GAN1fY#slide-3dd33bdac6c2">View the Hormuz oil presentation</a></p>
+
+      <section aria-labelledby="findings">
+        <div class="prose">
+          <h2 id="findings">What our team found</h2>
+          <p>Across our comparison windows, average absolute daily Brent price moves were 2.31 times as large after March 2, 2026. In the IMF data I used to verify vessel activity, observed daily transits through the strait also fell sharply.</p>
+        </div>
+        <figure class="chart">
+          <img src="assets/brent-monthly-moves.png" alt="Monthly average absolute daily Brent price changes, with larger moves after March 2, 2026." loading="lazy">
+          <figcaption>The average absolute daily Brent move rose from 1.57% to 3.63%.</figcaption>
+        </figure>
+        <figure class="chart">
+          <img src="assets/hormuz-monthly-transits.png" alt="Monthly average observed vessel transits through the Strait of Hormuz." loading="lazy">
+          <figcaption>In the IMF data I checked, observed transits fell from 85.0 to 6.2 per day on average across the two periods.</figcaption>
+        </figure>
+      </section>
+
+      <div class="prose">
+        <h2>My contribution</h2>
+        <p>I calculated absolute percentage changes between consecutive Brent price observations. I compared March 3, 2025 through February 27, 2026 with March 2 through October 20, 2026 and checked the result using an independent EIA download. I calculated shipping averages over calendar days, including observed zeros.</p>
+        <p>Vessel transits measure traffic through the strait. Estimating oil volumes or isolating the effect of the disruption on Brent prices would require additional analysis.</p>
+      </div>
+      <p class="credit">Data sources · U.S. Energy Information Administration, Europe Brent Spot Price FOB, and IMF PortWatch, Daily Chokepoints Data. Group coursework for BDI 513.</p>
     </article>
   </main>
   <footer class="shell site-footer">
