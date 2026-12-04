@@ -24,3 +24,4 @@ This log records Phoebe’s prompts to ChatGPT Codex (local) in chronological or
 18. “replace the starbucks and smartphone breakdown with these two case studies, because they dive deeper into analysis” [Files: case-study-04-rideshare-trips.ipynb and case-study-03-airbnb-listings-sql.ipynb.]
 19. “for the strait of hormuz, also do the same thing for it, like the NYC food community”
 20. “The Phoebe Yang is too big for the first page, include my school and degree on the first page”
+21. “Phoebe Yang is still too big, make it even smaller”
