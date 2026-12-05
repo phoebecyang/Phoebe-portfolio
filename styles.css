@@ -267,3 +267,20 @@ thead { background: #ebe7de; }
 .experience-list h3 { font-size: 1.05em; line-height: 1.35; margin: 0 0 0.2rem; }
 .experience-list p { margin: 0; }
 .experience-list .experience-date { color: #57564e; font-size: 0.95rem; margin-bottom: 0.3rem; }
+
+.hero {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
+  gap: clamp(1.5rem, 5vw, 5rem);
+}
+.hero-portrait {
+  display: block;
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+  border-radius: 0.5rem;
+}
+@media (max-width: 48rem) {
+  .hero { grid-template-columns: 1fr; }
+}
