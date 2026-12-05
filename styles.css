@@ -72,7 +72,7 @@ h1 {
 }
 
 .hero h1 {
-  margin: 0 0 clamp(1.25rem, 3vw, 2.5rem);
+  margin: 0;
   font-size: clamp(2rem, 4.5vw, 3.5rem);
   line-height: 1;
 }
@@ -268,19 +268,16 @@ thead { background: #ebe7de; }
 .experience-list p { margin: 0; }
 .experience-list .experience-date { color: #57564e; font-size: 0.95rem; margin-bottom: 0.3rem; }
 
-.hero {
-  display: grid;
+.hero-heading {
+  display: flex;
   align-items: center;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
-  gap: clamp(1.5rem, 5vw, 5rem);
+  gap: clamp(0.75rem, 2.5vw, 1.5rem);
+  margin-bottom: clamp(1.25rem, 3vw, 2.5rem);
 }
 .hero-portrait {
   display: block;
-  width: 100%;
-  max-width: 20rem;
+  flex: none;
+  width: clamp(3rem, 8vw, 5.5rem);
   height: auto;
-  border-radius: 0.5rem;
-}
-@media (max-width: 48rem) {
-  .hero { grid-template-columns: 1fr; }
+  border-radius: 0.35rem;
 }

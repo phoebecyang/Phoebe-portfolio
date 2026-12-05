@@ -28,3 +28,4 @@ This log records Phoebe’s prompts to ChatGPT Codex (local) in chronological or
 22. “with the resume I attached above, include my work experience on the website,  make them into a list so it is easier to read, and briefly summarize what I did for each job, no more than three sentences, and also include my undergrad degree in the first page”
 23. “rename the "work" as projects and website”
 24. “add this photo to the first page of the website” [Attached portrait.]
+25. “the photo is too big, make it smaller and put it next to my name”
