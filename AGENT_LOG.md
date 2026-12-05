@@ -25,3 +25,4 @@ This log records Phoebe’s prompts to ChatGPT Codex (local) in chronological or
 19. “for the strait of hormuz, also do the same thing for it, like the NYC food community”
 20. “The Phoebe Yang is too big for the first page, include my school and degree on the first page”
 21. “Phoebe Yang is still too big, make it even smaller”
+22. “with the resume I attached above, include my work experience on the website,  make them into a list so it is easier to read, and briefly summarize what I did for each job, no more than three sentences, and also include my undergrad degree in the first page”

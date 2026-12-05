@@ -88,6 +88,7 @@ h1 {
 }
 .hero-detail p { margin: 0; }
 .hero-education { line-height: 1.55; }
+.hero-education p + p { margin-top: 0.85rem; }
 .hero-education strong { display: block; font-size: clamp(1.125rem, 2.2vw, 1.5rem); }
 .hero-education span { display: block; }
 .button {
@@ -260,3 +261,9 @@ thead { background: #ebe7de; }
   .dashboard-controls { grid-template-columns: 1fr; }
   .nyc-chart-grid .bar-chart li { grid-template-columns: 1fr auto; }
 }
+
+.experience-list { padding-inline-start: 1.3rem; margin-block: 0.75rem 2rem; }
+.experience-list li { padding-inline-start: 0.25rem; margin-bottom: 1.15rem; }
+.experience-list h3 { font-size: 1.05em; line-height: 1.35; margin: 0 0 0.2rem; }
+.experience-list p { margin: 0; }
+.experience-list .experience-date { color: #57564e; font-size: 0.95rem; margin-bottom: 0.3rem; }
