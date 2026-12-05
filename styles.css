@@ -277,7 +277,7 @@ thead { background: #ebe7de; }
 .hero-portrait {
   display: block;
   flex: none;
-  width: clamp(2.5rem, 5vw, 4rem);
+  width: clamp(5rem, 10vw, 8rem);
   height: auto;
   aspect-ratio: 4 / 6;
   object-fit: cover;

@@ -30,3 +30,4 @@ This log records Phoebe’s prompts to ChatGPT Codex (local) in chronological or
 24. “add this photo to the first page of the website” [Attached portrait.]
 25. “the photo is too big, make it smaller and put it next to my name”
 26. “it is still too big, change it into a 4\*6 , and reorganize the front page, put the photo on the left, nane on the right, with my degree right below the photo and name”
+27. “now the photo is too small, make the size twice the size it is now, I think it will look better”
